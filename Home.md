@@ -6,4 +6,4 @@
 
 * [[2015년 계획|2015-plan]]
 * [[회의록|meeting-notes]]
-* [[피스 코드(Peace Code) 개인정보 처리방침|privacy-peacecode.org]]
+* [[개인정보 처리방침|privacy-peacecode.org]]
